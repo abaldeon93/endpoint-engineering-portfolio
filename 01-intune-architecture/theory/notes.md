@@ -23,3 +23,11 @@ What is used for?
   - Extend existing on-premises Active Directory implementations to Microsoft Entra ID
   - Configure Application Proxy (particularly useful to enable on-premise applications)
   - Configure Conditional Access
+
+
+### 2. Microsoft Entra ID Basics
+Formerly known as Azure Active Directory (AAD) is a cloud-based identity and access management service.
+It helps organizations manage users, groups and devices, ensuring secure access to applications and resources.
+### 3. Microsoft Entra ID Basics
+Formerly known as Azure Active Directory (AAD) is a cloud-based identity and access management service.
+It helps organizations manage users, groups and devices, ensuring secure access to applications and resources.
