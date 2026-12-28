@@ -65,3 +65,10 @@ Organizations that need to respond to identity risk and tightly control admin ac
 A large bank, healthcare provider, or global company
 
 ## 5. Microsoft Entra Domain Services
+
+Managed service used to deploy Kerberos based directory service.
+A common use case is Legacy app migration to Azure, but this app only support legacy authentication such Kerberos/NTLM.
+In Entra Directory Services you can create users
+There is only one way outbound trust
+Underlying domain controllers are managed by Microsoft.
+
